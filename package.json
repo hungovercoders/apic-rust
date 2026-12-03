@@ -6,7 +6,7 @@
     "build": "npm --prefix website ci && npm --prefix website run build"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@lhci/cli": "^0.15.1",
     "@playwright/test": "^1.65.1",
     "markdownlint-cli": "^0.50.0"
