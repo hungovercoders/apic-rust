@@ -33,7 +33,7 @@ clap = { version = "4", default-features = false, features = ["std", "help", "us
 clap_complete = "4"
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
 getrandom = "0.2"
-hmac = "0.12"
+hmac = "0.13"
 http-body-util = "0.1"
 hyper = { version = "1", features = ["client", "server", "http1", "http2"] }
 hyper-util = { version = "0.1", features = ["server-auto", "http1", "http2", "tokio"] }
