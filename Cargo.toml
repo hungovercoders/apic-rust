@@ -32,7 +32,7 @@ base64 = "0.22"
 clap = { version = "4", default-features = false, features = ["std", "help", "usage", "error-context", "suggestions", "string"] }
 clap_complete = "4"
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
-getrandom = "0.2"
+getrandom = "0.4"
 hmac = "0.12"
 http-body-util = "0.1"
 hyper = { version = "1", features = ["client", "server", "http1", "http2"] }
