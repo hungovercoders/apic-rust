@@ -17,7 +17,7 @@
 		"@astrojs/markdown-remark": "^7.3.5",
 		"@astrojs/starlight": "^0.43.1",
 		"astro": "^7.4.5",
-		"starlight-links-validator": "^0.27.0",
+		"starlight-links-validator": "^0.27.1",
 		"unist-util-visit": "^5.2.0"
 	},
 	"devDependencies": {
